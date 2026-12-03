@@ -229,6 +229,7 @@ int		mlx_app_init(t_mlx *mlx, int width, int height);
 void	mlx_put_pixel(t_mlx *mlx, int x, int y, int color);
 int		mlx_close(t_mlx *mlx);
 int		handle_key(int keycode, t_mlx *mlx);
+void	mlx_destroy_connection(t_mlx *mlx);
 
 //lighting.c
 t_vec3	shade(t_scene *scene, t_color obj_colour, t_vec3 hit, t_vec3 normal);
